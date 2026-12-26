@@ -2,6 +2,8 @@
 
 A Java console application for Data Structures Project 2. Player handles are vertices and friendships are undirected edges. The menu supports adding and removing players and friendships, listing direct and mutual friends, finding shortest friendship chains, and reporting connected communities. The comparison menu displays BFS and DFS paths for the same player pair.
 
+[Individual GitHub repository](https://github.com/goktug52873/data-project)
+
 ## Setup and commands
 
 Prerequisites are JDK 17 or newer and Princeton's `algs4.jar`. If the JAR is missing, run these commands from the project directory in PowerShell.
